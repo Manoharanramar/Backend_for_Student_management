@@ -1,5 +1,5 @@
-                                                                                               Student Management System  
-                                                                            Django + Django REST Framework + MongoDB + JWT Authentication
+                                                          #Student Management System  
+                                         #Django + Django REST Framework + MongoDB + JWT Authentication
 
 A backend REST API for managing students and courses using Django,Django REST Framework,MongoDB (MongoEngine) and JWT Authentication.  
 
